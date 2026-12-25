@@ -1,16 +1,27 @@
-## Hi there 👋
+<table>
+<tr>
+<td width="220" valign="top">
+<img src="axl-full-512.png" alt="AxL, the CodeFXR raccoon" width="200">
+</td>
+<td valign="top">
 
-<!--
-**CodeFXR/CodeFXR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```console
+CodeFXR@github
+─────────────────────────────
+Role:     Product Developer
+Project:  Crolendar
+OS:       Linux
+Terminal: Ghostty
+Uptime:   since Dec 2024
+─────────────────────────────
+```
 
-Here are some ideas to get you started:
+</td>
+</tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Crolendar](https://github.com/CodeFXR/Crolendar)** — one calendar for every scheduled job: crontab, systemd timers, Kubernetes CronJobs, and agent-proposed work on a single timeline. Nothing runs until a human approves it. `v0.3.0`
+
+**Sentinel** — CAC smart cards on Linux, done properly. Under development.
+
+🌐 [crolendar.codefxr.com](https://crolendar.codefxr.com)
