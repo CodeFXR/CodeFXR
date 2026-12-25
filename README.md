@@ -22,6 +22,4 @@ Uptime:   since Dec 2024
 
 **[Crolendar](https://github.com/CodeFXR/Crolendar)** — one calendar for every scheduled job: crontab, systemd timers, Kubernetes CronJobs, and agent-proposed work on a single timeline. Nothing runs until a human approves it. `v0.3.0`
 
-**Sentinel** — CAC smart cards on Linux, done properly. Under development.
-
 🌐 [crolendar.codefxr.com](https://crolendar.codefxr.com)
