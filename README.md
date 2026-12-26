@@ -8,6 +8,7 @@ Software made simple.
 
 [![Website](https://img.shields.io/badge/crolendar.codefxr.com-0d2137?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crolendar.codefxr.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2137?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/codefxr)
+[![Discord](https://img.shields.io/badge/Discord-0d2137?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1568801472718835752)
 
 </div>
 
