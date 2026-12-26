@@ -20,6 +20,6 @@ Linux · macOS · FreeBSD · Kubernetes — [crolendar.codefxr.com](https://crol
 ## GitHub metrics
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=CodeFXR&show_icons=true&hide_border=true&bg_color=0d2137&title_color=2dd4bf&icon_color=2dd4bf&text_color=e6edf3" alt="CodeFXR GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeFXR&layout=compact&hide_border=true&bg_color=0d2137&title_color=2dd4bf&text_color=e6edf3" alt="Top languages">
+<img src="https://github-stats-extended.vercel.app/api?username=CodeFXR&show_icons=true&hide_border=true&bg_color=0d2137&title_color=2dd4bf&icon_color=2dd4bf&text_color=e6edf3" alt="CodeFXR GitHub stats">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CodeFXR&layout=compact&hide_border=true&bg_color=0d2137&title_color=2dd4bf&text_color=e6edf3" alt="Top languages">
 </div>
